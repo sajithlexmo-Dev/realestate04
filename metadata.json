@@ -1,0 +1,6 @@
+{
+  "name": "Krona Construction & Real Estate",
+  "description": "Full-service architectural design, civil engineering, commercial contracting, and luxury real estate construction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
